@@ -46,7 +46,7 @@ export default function Navbar() {
           </a>
 
           <a
-            href="https://github.com/"
+            href="https://github.com/rkm838283"
             target="_blank"
             rel="noreferrer"
             className="text-2xl hover:text-cyan-400"

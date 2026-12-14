@@ -75,7 +75,7 @@ export default function Hero() {
           </div>
 
           <div className="flex gap-6 mt-10 text-3xl">
-            <a href="https://github.com/YOUR_USERNAME">
+            <a href="https://github.com/rkm838283">
               <FaGithub className="hover:text-cyan-400 transition" />
             </a>
 

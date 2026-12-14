@@ -8,17 +8,8 @@ const projects = [
       "A full-stack inventory management system with authentication, product management, stock monitoring, and dashboard analytics.",
     image: "/projects/inventory.png",
     technologies: ["React", "Node.js", "Express", "MongoDB"],
-    github: "https://github.com/YOUR_USERNAME/inventory-tracking-system",
-    demo: "https://your-demo-link.vercel.app",
-  },
-  {
-    title: "Fake News Detection",
-    description:
-      "Deep learning application that classifies fake and real news using EfficientNet and modern machine learning techniques.",
-    image: "/projects/fakenews.png",
-    technologies: ["Python", "TensorFlow", "OpenCV", "Flask"],
-    github: "https://github.com/YOUR_USERNAME/fake-news-detection",
-    demo: "#",
+    github: "https://github.com/rkm838283/NITC_Inventory_Management_System",
+    demo: "https://nitc-inventory-management-system.vercel.app",
   },
   {
     title: "Brain Tumor Detection",
@@ -26,8 +17,8 @@ const projects = [
       "AI-based brain tumor detection system using CNN models for MRI image classification with high accuracy.",
     image: "/projects/braintumor.png",
     technologies: ["Python", "TensorFlow", "CNN", "OpenCV"],
-    github: "https://github.com/YOUR_USERNAME/brain-tumor-detection",
-    demo: "#",
+    github: "https://github.com/rkm838283/Brain-Tumor-Detection",
+    demo: null,
   },
 ];
 
@@ -53,7 +44,7 @@ export default function Projects() {
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-3 md:grid-cols-2 gap-10 mt-20">
+        <div className="grid md:grid-cols-2 max-w-4xl mx-auto gap-10 mt-20">
           {projects.map((project, index) => (
             <motion.div
               key={index}
@@ -93,27 +84,33 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <div className="flex gap-4 mt-8">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex-1 flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 py-3 rounded-xl transition"
-                  >
-                    <FaGithub />
-                    GitHub
-                  </a>
+                {(project.github || project.demo) && (
+                  <div className="flex gap-4 mt-8">
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex-1 flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 py-3 rounded-xl transition"
+                      >
+                        <FaGithub />
+                        GitHub
+                      </a>
+                    )}
 
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex-1 flex items-center justify-center gap-2 bg-cyan-500 hover:bg-cyan-600 py-3 rounded-xl transition"
-                  >
-                    <FaExternalLinkAlt />
-                    Live
-                  </a>
-                </div>
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex-1 flex items-center justify-center gap-2 bg-cyan-500 hover:bg-cyan-600 py-3 rounded-xl transition"
+                      >
+                        <FaExternalLinkAlt />
+                        Live Demo
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             </motion.div>
           ))}

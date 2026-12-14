@@ -24,7 +24,7 @@ const experiences = [
     organization: "Research & Academic Projects",
     duration: "2024 – Present",
     description:
-      "Built AI solutions including Fake News Detection and Brain Tumor Detection using TensorFlow, CNNs, and OpenCV.",
+      "Built a brain tumor detection system using TensorFlow, CNNs, and OpenCV.",
   },
 ];
 
