@@ -22,7 +22,6 @@ function App() {
 
         <Projects />
 
-
         <Education />
 
         <Contact />
