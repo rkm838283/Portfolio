@@ -38,7 +38,7 @@ export default function Navbar() {
           ))}
 
           <a
-            href="/resume.pdf"
+            href={`${import.meta.env.BASE_URL}LATEST_RESUME.pdf`}
             className="px-5 py-2 rounded-full bg-cyan-500 hover:bg-cyan-600 transition"
           >
             Resume
@@ -88,7 +88,8 @@ export default function Navbar() {
 
           <div className="p-6">
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}LATEST_RESUME.pdf`}
+              download
               className="block text-center bg-cyan-500 py-3 rounded-lg"
             >
               Download Resume

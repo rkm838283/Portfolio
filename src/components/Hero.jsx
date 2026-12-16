@@ -66,7 +66,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}LATEST_RESUME.pdf`}
               className="btn-outline flex items-center gap-2"
             >
               <FaDownload />
