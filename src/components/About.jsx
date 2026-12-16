@@ -4,7 +4,7 @@ import { FaUserGraduate, FaLaptopCode, FaBrain, FaCode } from "react-icons/fa";
 const stats = [
   {
     icon: <FaLaptopCode size={30} />,
-    value: "15+",
+    value: "5+",
     title: "Projects",
   },
   {
