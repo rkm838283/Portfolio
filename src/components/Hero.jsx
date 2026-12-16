@@ -34,7 +34,7 @@ export default function Hero() {
           <p className="text-cyan-400 text-lg font-semibold">👋 Hello, I'm</p>
 
           <h1 className="text-6xl md:text-7xl font-extrabold mt-3 leading-tight">
-            Rohit
+            Rohit Maurya
             <br />
             <span className="gradient-text">Maurya</span>
           </h1>

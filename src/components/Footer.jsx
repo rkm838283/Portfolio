@@ -55,13 +55,13 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-slate-800 mt-10 pt-8 text-center text-gray-400">
+        {/* <div className="border-t border-slate-800 mt-10 pt-8 text-center text-gray-400">
           <p className="flex items-center justify-center gap-2 flex-wrap">
             © {currentYear} Rohit Maurya. Built with React, Tailwind CSS &
             Framer Motion
             <FaHeart className="text-red-500 animate-pulse" />
           </p>
-        </div>
+        </div> */}
       </div>
     </footer>
   );
